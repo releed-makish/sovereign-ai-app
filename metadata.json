@@ -1,0 +1,6 @@
+{
+  "name": "Sovereign AI Analyst",
+  "description": "An existential strategist and proactive mental autonomy dashboard using the 8 blocks of synthetic architectonics.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
